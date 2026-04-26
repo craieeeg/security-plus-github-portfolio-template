@@ -979,19 +979,6 @@ Before sharing a GitHub portfolio, students should check:
 
 ---
 
-# Suggested Marking Criteria for Instructors
-
-| Criteria | Excellent | Good | Needs Improvement |
-|---|---|---|---|
-| Organisation | Clear structure, logical folders, strong README | Mostly clear and readable | Disorganised or incomplete |
-| Security Accuracy | Concepts are accurate and well explained | Minor errors only | Several inaccurate explanations |
-| Practical Value | Useful, realistic, and applicable | Some practical use | Mostly theoretical or unclear |
-| Documentation | Clear, professional, and detailed | Understandable but brief | Limited explanation |
-| Security+ Mapping | Strong link to Security+ objectives | Some link to Security+ | Little or no clear link |
-| Professionalism | Suitable for portfolio or employer review | Mostly suitable | Needs significant improvement |
-
----
-
 # Final Guidance for Students
 
 A good cybersecurity GitHub portfolio does not need to be advanced. It needs to be clear, safe, organised, and honest.
